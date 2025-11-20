@@ -1,15 +1,46 @@
+# ==========================
+#  Android / Kotlin Project
+# ==========================
+
+# IntelliJ / Android Studio
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+.idea/
+.idea/*
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local config (never commit)
 local.properties
+
+# MacOS
+.DS_Store
+Thumbs.db
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore (IMPORTANT)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Crashlytics / Firebase (future use)
+fabric.properties
+crashlytics.properties
+crashlytics-build.properties
+
+# Cache / temp
+*.temp
+*.tmp
